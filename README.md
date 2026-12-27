@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 01 - Detección y mitigación de fuerza bruta SSH en Linux
 
 ## Objetivo
